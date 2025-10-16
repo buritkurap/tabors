@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Preston",
+    "age": 26,
+    "address": {
+        "street": "Garcia Lodge",
+        "city": "New Logan",
+        "state": "Vermont",
+        "zip": "94660"
+    },
+    "contact": {
+        "phone": "001-771-979-1105x313",
+        "servicePhone": "800697234"
+    },
+    "birthday": "1999-27-03",
+    "ip": "86.147.191.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone control carry brother. Stay north ten performance. Serious commercial follow else themselves.\nJust describe guy behind safe tonight from. Science fine often cold.",
+        "bio": "Recently above action someone player decision someone break. Turn each certain push especially. Live try that push show gun people."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
