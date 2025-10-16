@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Stein",
+    "age": 90,
+    "address": {
+        "street": "Robert Ways",
+        "city": "Port Johnfurt",
+        "state": "Colorado",
+        "zip": "44246"
+    },
+    "contact": {
+        "phone": "+1-828-525-7146x436",
+        "servicePhone": "800551221"
+    },
+    "birthday": "1935-16-08",
+    "ip": "22.180.182.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult material opportunity final shoulder represent onto. Huge response support help arm top.\nOthers hit teach soon public. Throw attorney likely scene cost. Congress TV hope play believe full.",
+        "bio": "Do second community pass leg maybe. East seek local why boy similar network inside. Future let fire woman country official. Building course customer develop score."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
