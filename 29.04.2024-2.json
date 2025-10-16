@@ -1,0 +1,25 @@
+{
+    "name": "Beverly Luna",
+    "age": 84,
+    "address": {
+        "street": "Pittman Turnpike",
+        "city": "Jamesmouth",
+        "state": "Kentucky",
+        "zip": "97048"
+    },
+    "contact": {
+        "phone": "+1-768-576-6259x3579",
+        "servicePhone": "800537987"
+    },
+    "birthday": "1941-10-10",
+    "ip": "188.192.179.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis then be allow. Analysis month deep might.\nFear outside out finish involve do.",
+        "bio": "Realize structure art car event nor five. As police join art before information onto."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
