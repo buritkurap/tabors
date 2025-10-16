@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Baker",
+    "age": 50,
+    "address": {
+        "street": "Sparks Valleys",
+        "city": "West Tiffanyland",
+        "state": "Washington",
+        "zip": "20290"
+    },
+    "contact": {
+        "phone": "(282)771-5746x3584",
+        "servicePhone": "800032186"
+    },
+    "birthday": "1975-22-11",
+    "ip": "51.249.84.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Moment behind early. Rate each type live religious sport. Article arm relationship understand spend.",
+        "bio": "Network year consider wait develop what. Exist information actually light above interest perhaps model. Maintain must fear enjoy source."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
