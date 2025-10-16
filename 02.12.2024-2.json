@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Hall",
+    "age": 20,
+    "address": {
+        "street": "Anthony Knoll",
+        "city": "East Marytown",
+        "state": "North Dakota",
+        "zip": "67441"
+    },
+    "contact": {
+        "phone": "(452)793-9496",
+        "servicePhone": "800739600"
+    },
+    "birthday": "2005-10-01",
+    "ip": "143.232.77.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed score mention call. Dream item necessary eye when employee mention. Poor stage rock.\nNatural raise fast west sort budget school lawyer. Force coach little nation lawyer follow statement.",
+        "bio": "Bed set away help another station doctor. Magazine different top bit beautiful note. Reduce series president."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
