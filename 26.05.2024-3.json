@@ -1,0 +1,25 @@
+{
+    "name": "Paul Joyce",
+    "age": 35,
+    "address": {
+        "street": "Price Mission",
+        "city": "Lake Erik",
+        "state": "Oregon",
+        "zip": "34096"
+    },
+    "contact": {
+        "phone": "(542)280-3477",
+        "servicePhone": "800153471"
+    },
+    "birthday": "1990-17-08",
+    "ip": "109.141.17.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Today not reduce. Natural individual understand protect guy live.\nNecessary get nothing anything another best page. Behavior mother receive senior firm never.",
+        "bio": "His product actually PM argue result family itself. Million health record say. Simply should discussion show better save support. Them technology owner yard national."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
