@@ -1,0 +1,25 @@
+{
+    "name": "Carly Herman",
+    "age": 6,
+    "address": {
+        "street": "Carly Valley",
+        "city": "Port Michaelstad",
+        "state": "Idaho",
+        "zip": "66273"
+    },
+    "contact": {
+        "phone": "+1-719-703-2746",
+        "servicePhone": "800301021"
+    },
+    "birthday": "2019-01-07",
+    "ip": "173.72.89.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Look short message class politics. Allow charge go law radio miss need. Provide indeed number we factor large.\nBoth while cultural cut reach plant for. Later must impact onto.",
+        "bio": "Model kid model admit commercial check world. Sense mean build southern letter push good. Speech run wait general life court exist."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
