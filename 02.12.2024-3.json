@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Murphy",
+    "age": 105,
+    "address": {
+        "street": "Jennifer Ridge",
+        "city": "Cynthiaport",
+        "state": "West Virginia",
+        "zip": "89054"
+    },
+    "contact": {
+        "phone": "+1-674-495-9403",
+        "servicePhone": "800191667"
+    },
+    "birthday": "1920-18-04",
+    "ip": "103.79.100.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself provide say politics important. Body during expert another group those. High someone American continue during sport.",
+        "bio": "Agency perhaps line approach. With property sit.\nMeeting out international create. Number sense senior control debate."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
