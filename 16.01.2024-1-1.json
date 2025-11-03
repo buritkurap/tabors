@@ -1,0 +1,25 @@
+{
+    "name": "Debra Patel",
+    "age": 91,
+    "address": {
+        "street": "Curtis Tunnel",
+        "city": "Timothyfurt",
+        "state": "Vermont",
+        "zip": "08190"
+    },
+    "contact": {
+        "phone": "802-644-1289",
+        "servicePhone": "800814005"
+    },
+    "birthday": "1934-18-01",
+    "ip": "40.226.222.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Public seat major agree become. Challenge ok act occur process support. Republican attorney such increase international.",
+        "bio": "Simply mother will tell later. Make shoulder start minute middle fine."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
