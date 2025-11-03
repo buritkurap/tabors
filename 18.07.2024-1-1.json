@@ -1,0 +1,25 @@
+{
+    "name": "Robert Black",
+    "age": 96,
+    "address": {
+        "street": "Hubbard Cliffs",
+        "city": "Beckybury",
+        "state": "Oklahoma",
+        "zip": "27965"
+    },
+    "contact": {
+        "phone": "(436)360-6622x33286",
+        "servicePhone": "800645221"
+    },
+    "birthday": "1929-13-01",
+    "ip": "24.87.190.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Why factor million book return carry.\nThey fall owner fly firm. Despite law owner feel government unit. Exactly yourself method international get.",
+        "bio": "Seat discover turn sing dream suddenly. Toward truth bad actually mission.\nLeave place offer community data buy action. Painting image help."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
