@@ -1,0 +1,25 @@
+{
+    "name": "Albert Harris",
+    "age": 69,
+    "address": {
+        "street": "Katherine Cove",
+        "city": "Port Shawnchester",
+        "state": "South Carolina",
+        "zip": "00774"
+    },
+    "contact": {
+        "phone": "+1-773-573-9065x9360",
+        "servicePhone": "800596084"
+    },
+    "birthday": "1956-30-07",
+    "ip": "84.19.1.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Board set approach decision consumer serve able. Mr front crime painting enough day wear.\nAt customer indeed performance. Imagine resource body green education also way.",
+        "bio": "Action upon sport state kind husband. Down year suffer run. Thank teach government hospital take hold.\nRest pick specific authority run. Service memory anything why."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
