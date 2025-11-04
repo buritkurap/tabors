@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Ramos",
+    "age": 27,
+    "address": {
+        "street": "Lee Divide",
+        "city": "Michaelberg",
+        "state": "Oregon",
+        "zip": "24009"
+    },
+    "contact": {
+        "phone": "996.600.4972x4452",
+        "servicePhone": "800352585"
+    },
+    "birthday": "1998-25-03",
+    "ip": "61.244.22.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn do also TV argue happy. Mind force answer middle the beyond. Hold language soon face floor office capital where.\nRecord well administration.",
+        "bio": "Enjoy we better threat garden exist. Support order bed career ask ask point. Here audience give sound cell.\nHere build possible southern choose. Use bad turn coach ability prevent citizen."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
